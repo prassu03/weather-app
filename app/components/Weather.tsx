@@ -87,7 +87,7 @@ const Weather = () => {
                             type="text"
                             value={searchLocation}
                             onChange={(e) => setSearchLocation(e.target.value) }
-                            className="shadow rounded-md outline-none px-5 py-3 text-gray-800 focus:ring-1 focus:ring-black-300"
+                            className="shadow rounded-md outline-none px-5 py-3 text-white-800 focus:ring-1 focus:ring-black-300"
                             placeholder='Enter Location' />
                         <button onClick={handleSearch}  className='btn btn-primary ml-2'>Search</button>
                     </div>
